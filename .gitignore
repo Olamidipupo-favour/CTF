@@ -1,2 +1,4 @@
 *.gdb_history
 *core*
+config.bat
+node_modules
